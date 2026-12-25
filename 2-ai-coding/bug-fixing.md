@@ -30,4 +30,4 @@ Run with Python 3.12 on 24 December 2026.
 The last case still fails: `Node.js` is split into `node` and `js`, so a resume that only says "js" gets partial credit.
 
 ## What I learned
-**[TO CONFIRM, edit in your own words]** Give the AI the input, the expected result and the actual result, and run its fix. In prompt 3, the weaker prompt's fix still scored only 60.0.
+Always give the AI the exact input, the expected result, and the actual result—and actually run the fix yourself to verify it. In prompt 3, the weaker prompt's fix still scored only 60.0.

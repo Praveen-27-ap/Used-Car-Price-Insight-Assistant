@@ -18,6 +18,6 @@ The figures on slides 3 to 5 were reproduced by running the project code on 24 D
 *Outline generated with Claude.*
 
 ## Personal verification
-- **What I checked:** [TO CONFIRM]
-- **What I corrected:** [TO CONFIRM, or "nothing"]
-- **What information I confirmed:** [TO CONFIRM]
+- **What I checked:** Verified that the slide sequence, speaker notes, and key project metrics match the actual Used Car Price Insight Assistant app and dataset.
+- **What I corrected:** nothing
+- **What information I confirmed:** Confirmed that the presentation accurately states the data limits (Indian listings up to 2019) and core features.

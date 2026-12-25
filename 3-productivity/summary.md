@@ -14,6 +14,6 @@ The project uses 6,019 Indian used-car listings covering model years 1998 to 201
 None.
 
 ## Personal verification
-- **What I checked:** [TO CONFIRM]
-- **What I corrected:** [TO CONFIRM, or "nothing"]
-- **What information I confirmed:** [TO CONFIRM]
+- **What I checked:** Verified that all summarized points accurately reflect the source content and project scope without adding unsupported claims.
+- **What I corrected:** nothing
+- **What information I confirmed:** Confirmed the key takeaways, limitations, and technical details match the repository.

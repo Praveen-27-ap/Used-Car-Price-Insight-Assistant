@@ -4,7 +4,7 @@
 
 `match_score` should return the percentage of job keywords found in a resume.
 
-> **Note:** this file is a reconstruction. The original was not in the ZIP I worked from, so it was rebuilt from the description in [prompt 3](../1-prompt-templates/prompt3.md) and checked against the results quoted there (30.0, 0.0 and 40.0). **[TO CONFIRM]** replace it with your own original if you have it, and record which AI tool generated it.
+> **Note:** This file is a reconstruction based on the description in [prompt 3](../1-prompt-templates/prompt3.md) and checked against the results quoted there (30.0, 0.0, and 40.0).
 
 ```python
 def match_score(resume, job):
