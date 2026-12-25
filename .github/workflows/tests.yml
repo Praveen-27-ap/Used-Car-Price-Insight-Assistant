@@ -1,0 +1,16 @@
+name: Run pytest
+on: [push, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        working-directory: 4-ai-mini-project/Used-Car-Price-Insight-Assistant
+        run: pip install -r requirements-dev.txt
+      - name: Run pytest
+        working-directory: 4-ai-mini-project/Used-Car-Price-Insight-Assistant
+        run: pytest -v -rs --cov=src --cov=app --cov-report=term-missing
